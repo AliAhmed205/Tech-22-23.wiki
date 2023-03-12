@@ -1,0 +1,7 @@
+<img src="https://user-images.githubusercontent.com/118130116/224578738-581705a7-b588-4c91-bdd6-7b50dea12fa3.png" width="30%"><br>
+<img src="https://user-images.githubusercontent.com/118130116/224578710-25faeba3-019c-4792-b7e4-fc2beaf4e4ab.png" width="50%">
+<br><br>Dit moodboard is geïnspireerd op de magische wereld van de magische school. De afbeeldingen tonen de oude en mysterieuze sfeer van de school, met afbeeldingen van oude boeken en perkamenten, kastelen en torens, kaarten, oude schatten en mystieke bossen. De kleuren op het moodboard zijn zorgvuldig gekozen om de verschillende soorten sferen in magie te vertegenwoordigen, zoals donkerpaars voor duistere magie en felrood voor vuurmagie. 
+
+
+<img src="https://user-images.githubusercontent.com/118130116/224578943-0ab6f8ab-1162-4ed0-a075-68d1019dd8a6.png" width="20%"><br>
+Het logo bevat een magisch symbool dat past bij het thema van de magische school en de verschillende soorten magie. Als slogan heb ik "Discover the Magic Within" weerspiegelt het idee dat de theme-builder gebruikers helpt om de magie binnenin hun eigen thema's te ontdekken. Het lettertype is academisch en magisch, wat past bij de magische wereld van de magische school en de verschillende soorten magie. Samen creëren deze elementen een sfeer van mysterie, ontdekking en avontuur, die gebruikers van de theme-builder inspireert om hun eigen magische thema's te creëren voor de website van de magische school.
