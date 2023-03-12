@@ -1,6 +1,6 @@
 ## Concept | 
 * [Idea & Concept](https://github.com/AliAhmed205/Tech-22-23/wiki/Idea-&-Concept)
-* [Target Audience](https://github.com/AliAhmed205/projecttech/wiki/Target-Audience)
+* [Target Audience](https://github.com/AliAhmed205/Tech-22-23/wiki/Target-Audience)
 * [Job Stories](https://github.com/AliAhmed205/projecttech/wiki/job-stories)
 * [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
