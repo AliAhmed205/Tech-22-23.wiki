@@ -19,6 +19,5 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/118130116/220921990-3a74e983-36e3-4f28-a45f-b3700752acaa.png" width="100%"></p>
 <img src="https://user-images.githubusercontent.com/118130116/223174855-289a63b2-013f-4e45-b0b0-978246339604.png" width="10%"> 
 
-<p align="left"><img src="https://user-images.githubusercontent.com/118130116/223104420-a5533f0d-0bf0-4e61-baa1-959f8c92e8a1.png" width="1%"> Als een Student, wil gemakkelijk kunnen navigeren naar de thema's <img src="https://user-images.githubusercontent.com/118130116/223104420-a5533f0d-0bf0-4e61-baa1-959f8c92e8a1.png" width="1%"</p>
 
 
