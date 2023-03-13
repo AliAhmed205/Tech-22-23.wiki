@@ -22,11 +22,3 @@
 <p align="left"><img src="https://user-images.githubusercontent.com/118130116/223104420-a5533f0d-0bf0-4e61-baa1-959f8c92e8a1.png" width="1%"> Als een Student, wil gemakkelijk kunnen navigeren naar de thema's <img src="https://user-images.githubusercontent.com/118130116/223104420-a5533f0d-0bf0-4e61-baa1-959f8c92e8a1.png" width="1%"</p>
 
 
-<p align="left"><img src="https://user-images.githubusercontent.com/118130116/223104420-a5533f0d-0bf0-4e61-baa1-959f8c92e8a1.png" width="1%"> Als een Student, wil ik onderscheid in stijl zien van de opleidingen <img src="https://user-images.githubusercontent.com/118130116/223104420-a5533f0d-0bf0-4e61-baa1-959f8c92e8a1.png" width="1%"</p>
-
-
-<p align="left"><img src="https://user-images.githubusercontent.com/118130116/223104420-a5533f0d-0bf0-4e61-baa1-959f8c92e8a1.png" width="1%"> Als een Student, wil ik zoveel mogelijk zien over de opleiding, om te zien welk bij mij het meest past <img src="https://user-images.githubusercontent.com/118130116/223104420-a5533f0d-0bf0-4e61-baa1-959f8c92e8a1.png" width="1%"</p> 
-
-<p align="left"><img src="https://user-images.githubusercontent.com/118130116/223104420-a5533f0d-0bf0-4e61-baa1-959f8c92e8a1.png" width="1%"> Als een Student, zou ik het leuk vinden om te zien welke docenten les geven per opleiding <img src="https://user-images.githubusercontent.com/118130116/223104420-a5533f0d-0bf0-4e61-baa1-959f8c92e8a1.png" width="0.80%"</p> 
-
-<p align="left"><img src="https://user-images.githubusercontent.com/118130116/223104420-a5533f0d-0bf0-4e61-baa1-959f8c92e8a1.png" width="1%"> Als een Student, wil ik statistieken van de meest gekozen thema's. Zo kunnen we de andere thema's opleuken met dezelfde soort aantrekkingspunten <img src="https://user-images.githubusercontent.com/118130116/223104420-a5533f0d-0bf0-4e61-baa1-959f8c92e8a1.png" width="1%"</p>
