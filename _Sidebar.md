@@ -3,7 +3,7 @@
 * [Target Audience](https://github.com/AliAhmed205/Tech-22-23/wiki/Target-Audience)
 * [Job Stories](https://github.com/AliAhmed205/Tech-22-23/wiki/Job-Stories)
 * [Requirements](https://github.com/AliAhmed205/Tech-22-23/wiki/Requirements)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
+* [Design & Styling](https://github.com/AliAhmed205/Tech-22-23/wiki/Design-&-Styling)
 * [Interface](https://github.com/cmda-bt/pt-course-21-22/wiki/interface)
 
 ## Configuration | 
