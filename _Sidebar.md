@@ -11,7 +11,6 @@
 * [Local Dev Environment](https://github.com/AliAhmed205/Tech-22-23/wiki/Local-Dev-Environment)
 * [Linters and Standards](https://github.com/AliAhmed205/Tech-22-23/wiki/Linters-and-Standards)
 * [Deployment](https://github.com/AliAhmed205/Tech-22-23/wiki/Deployment)
-* [Dev Dep + Dependencies](https://github.com/AliAhmed205/Tech-22-23/wiki/Deployment)
 
 
 ## Server-side | 
