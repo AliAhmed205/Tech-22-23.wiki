@@ -16,6 +16,9 @@ Dit is hoe het eruit komt te zien op MongoDB:
 <br>
 <br>
 Op de theme-builder web app. kun je het toevoegde thema's data ook bekijken en verwijderen door simpelweg op "Delete Theme" te klikken.
+<br>
+<br>
+
 <img width="392" alt="Scherm­afbeelding 2023-03-16 om 10 48 30" src="https://user-images.githubusercontent.com/118130116/225579341-fcda66cc-388d-4ecb-91ec-91f8dcb10b6e.png">
 
 
