@@ -15,7 +15,7 @@
 
 ## Server-side | 
 * [Templating engine](https://github.com/AliAhmed205/Tech-22-23/wiki/Templating)
-* [Application structure](https://github.com/cmda-bt/pt-course-21-22/wiki/structure)
+* [Application structure](https://github.com/AliAhmed205/Tech-22-23/wiki/Application-Structure)
 * [Database structure](https://github.com/cmda-bt/pt-course-21-22/wiki/database)
 
 ## Client-side | 
@@ -25,5 +25,4 @@
 
 ## Meta | 
 * [Feedback](https://github.com/cmda-bt/pt-course-21-22/wiki/feedback)
-* [Process](https://github.com/cmda-bt/pt-course-21-22/wiki/process)
 * [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
