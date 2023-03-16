@@ -1,4 +1,7 @@
 <img src="https://user-images.githubusercontent.com/118130116/225493878-1c02132d-8a37-4b8f-8a75-6ebc5308c6f0.png" alt="Local Dev Environment" width="40%">
+<img width="60%" alt="Scherm­afbeelding 2023-03-16 om 03 49 43" src="https://user-images.githubusercontent.com/118130116/225497672-19710f45-c900-4e3e-b424-46fe87b66adb.png">
+<br>
+<br>
 <br>
 <img src="https://user-images.githubusercontent.com/118130116/225494417-374b7ef7-2004-41b2-96e7-fa5c85f500f9.png" alt="Visual Code Studio" width="30%"> 
 
