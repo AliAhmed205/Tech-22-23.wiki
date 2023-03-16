@@ -20,7 +20,7 @@
 
 ## Client-side | 
 * [Progressive Enhancement](https://github.com/AliAhmed205/Tech-22-23/wiki/Progressive-Enhancement)
-* [API's research](https://github.com/cmda-bt/pt-course-21-22/wiki/api)
+* [API's research](https://github.com/AliAhmed205/Tech-22-23/wiki/API's)
 * [Client-side Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component)
 
 ## Meta | 
