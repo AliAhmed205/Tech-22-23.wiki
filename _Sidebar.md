@@ -19,7 +19,7 @@
 * [Database structure](https://github.com/AliAhmed205/Tech-22-23/wiki/Database-Structure)
 
 ## Client-side | 
-* [Progressive Enhancement](https://github.com/cmda-bt/pt-course-21-22/wiki/enhancement)
+* [Progressive Enhancement](https://github.com/AliAhmed205/Tech-22-23/wiki/Progressive-Enhancement)
 * [API's research](https://github.com/cmda-bt/pt-course-21-22/wiki/api)
 * [Client-side Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component)
 
