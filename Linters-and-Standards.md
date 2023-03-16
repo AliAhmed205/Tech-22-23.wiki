@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/118130116/225550744-69b302c5-f3e5-4fd4-9877-c7612fa5a2b1.png" alt="Linters and Standards logo" width="40%">
+<img src="https://user-images.githubusercontent.com/118130116/225550744-69b302c5-f3e5-4fd4-9877-c7612fa5a2b1.png" alt="Linters and Standards logo" width="50%">
 
 <br>
 <img src="https://user-images.githubusercontent.com/118130116/225550329-a78a6e1d-93d8-447b-9155-5893667ea652.png" alt="ESLint Titel" width="10%"> <br>
