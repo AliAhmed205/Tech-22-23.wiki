@@ -16,7 +16,7 @@
 ## Server-side | 
 * [Templating engine](https://github.com/AliAhmed205/Tech-22-23/wiki/Templating)
 * [Application structure](https://github.com/AliAhmed205/Tech-22-23/wiki/Application-Structure)
-* [Database structure](https://github.com/cmda-bt/pt-course-21-22/wiki/database)
+* [Database structure](https://github.com/AliAhmed205/Tech-22-23/wiki/Database-Structure)
 
 ## Client-side | 
 * [Progressive Enhancement](https://github.com/cmda-bt/pt-course-21-22/wiki/enhancement)
