@@ -24,4 +24,4 @@
 * [Client-side Component](https://github.com/AliAhmed205/Tech-22-23/wiki/Client-side-Component)
 
 ## Meta | 
-* [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
+* [Resources](https://github.com/AliAhmed205/Tech-22-23/wiki/Recourses)
